@@ -110,6 +110,14 @@ Currently working as a **Senior Lead Engineer at Quest Global**, with previous e
 
 ---
 
+## 🐍 Contribution Activity
+
+<p align="center">
+  <img width="95%" src="https://raw.githubusercontent.com/Yogesh78279/Yogesh78279/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+</p>
+
+---
+
 ## 🤝 Connect With Me
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yogesh78279@gmail.com)
